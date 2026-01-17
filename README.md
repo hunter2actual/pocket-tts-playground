@@ -1,0 +1,1 @@
+uv run python src/tts_playground/main.py
